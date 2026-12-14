@@ -7,15 +7,15 @@ type Item = CvContent["experience"]["items"][number];
 
 function Timeline({ items }: { items: Item[] }) {
   return (
-    <ol className="space-y-10 border-l border-gray/40 pl-8">
+    <ol className="space-y-12 border-l border-line pl-8">
       {items.map((item) => (
         <li key={item.title} className="relative">
           {/* Square marker centred on the vertical line. */}
-          <span className="absolute top-1 -left-[40.5px] flex bg-background" aria-hidden="true">
+          <span className="absolute top-1 -left-[38.5px] flex outline-4 outline-background" aria-hidden="true">
             <span className="square-marker" />
           </span>
-          <p className="text-sm text-primary">{item.period}</p>
-          <h3 className="mt-1 text-xl font-medium">{item.title}</h3>
+          <p className="text-sm font-semibold tracking-wide text-primary uppercase">{item.period}</p>
+          <h3 className="mt-1 text-xl font-bold">{item.title}</h3>
           <p className="text-gray">{item.place}</p>
           <p className="mt-3 max-w-3xl text-gray">{item.description}</p>
           {item.tags && item.tags.length > 0 && (

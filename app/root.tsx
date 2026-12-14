@@ -23,7 +23,7 @@ export const links: Route.LinksFunction = () => [
   },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap",
+    href: "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap",
   },
 ];
 
@@ -72,7 +72,7 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
       <h1 className="heading">{message}</h1>
       <p className="text-gray">{details}</p>
       <a href="/" className={buttonClass("primary", "w-fit")}>
-        home =&gt;
+        home
       </a>
       {stack && (
         <pre className="w-full overflow-x-auto border border-gray p-4 text-sm text-gray">

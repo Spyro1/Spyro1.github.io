@@ -18,14 +18,15 @@ export default {
     language: "Nyelv",
   },
   hero: {
-    eyebrow: "Szenes Márton · Budapest",
-    title: ["Elhivatott ", { highlight: "full-stack fejlesztő" }],
+    eyebrow: "",
+    role: "Full-stack fejlesztő",
+    stackLabel: "Fő technológiák",
     description:
       "Az Evosoftnál C# .NET-tel és Angularral dolgozom, a BME-s diákközösségnek Pythonban és Reactben fejlesztek. Az egyik szolgáltatásomat élesben több mint 10 000-en használják.",
     status: "Tanulj | Építs | Fejlődj",
-    contactCta: "Írj nekem =>",
+    contactCta: "Írj nekem",
     downloadCv: "Önéletrajz letöltése",
-    cvLanguageNote: "(egyelőre csak angolul)",
+    cvLanguageNote: "(angol)",
     photoAlt: "Szenes Márton portréja",
   },
   quote: {
@@ -149,7 +150,7 @@ export default {
         description: "Reszponzív weboldal egy pénzügyi tanácsadónak, kapcsolatfelvételi űrlappal.",
       },
     },
-    links: { live: "Élő =>", github: "GitHub =>", gitlab: "GitLab =>" },
+    links: { live: "Élő", github: "GitHub", gitlab: "GitLab" },
   },
   skills: {
     heading: "készségek",
@@ -189,6 +190,8 @@ export default {
       "Full-stack és backend pozíciók érdekelnek, és szabadúszó projektekre is nyitott vagyok. E-mailben érsz el a leggyorsabban, de LinkedInen is megtalálsz.",
     boxTitle: "Itt érsz el",
     photoAlt: "Szenes Márton nevet",
+    bannerAlt: "Szenes Márton, full-stack fejlesztő: Python, React, C# .NET, Angular",
+    linkedinCta: "Keress meg LinkedInen",
   },
   footer: {
     description: "Full-stack szoftvermérnök, Budapest.",

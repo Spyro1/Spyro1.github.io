@@ -4,11 +4,11 @@ import { cn } from "~/lib/utils";
 type Variant = "primary" | "secondary";
 
 const base =
-  "inline-flex items-center justify-center gap-2 border px-4 py-2 font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
+  "inline-flex items-center justify-center gap-2 border-2 px-5 py-2.5 text-sm font-semibold tracking-wide uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
 
 const variants: Record<Variant, string> = {
-  primary: "border-primary text-white hover:bg-primary-op",
-  secondary: "border-gray text-gray hover:bg-gray-op hover:text-white",
+  primary: "border-primary bg-primary text-black hover:bg-transparent hover:text-primary",
+  secondary: "border-white/70 text-white hover:border-white hover:bg-white hover:text-black",
 };
 
 export function buttonClass(variant: Variant = "primary", className?: string) {

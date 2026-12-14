@@ -9,7 +9,7 @@ type SocialLinksProps = {
   className?: string;
 };
 
-const linkClass = "block p-1 text-gray transition-colors hover:text-white";
+const linkClass = "block p-1 text-gray transition-colors hover:text-primary";
 
 export function SocialLinks({ vertical = false, withCv = false, className }: SocialLinksProps) {
   const { lang, t } = useContent();

@@ -13,7 +13,7 @@ export function LanguageSwitcher() {
     <div
       role="group"
       aria-label={t.nav.language}
-      className="flex items-center gap-1 border border-gray px-2 py-0.5 text-sm"
+      className="flex items-center gap-1 border border-line px-2 py-0.5 text-sm font-medium uppercase"
     >
       {locales.map((locale, i) => (
         <Fragment key={locale}>
@@ -30,7 +30,7 @@ export function LanguageSwitcher() {
             aria-current={locale === lang ? "true" : undefined}
             className={cn(
               "px-1 transition-colors",
-              locale === lang ? "font-semibold text-white" : "text-gray hover:text-white",
+              locale === lang ? "font-semibold text-primary" : "text-gray hover:text-white",
             )}
           >
             {locale}

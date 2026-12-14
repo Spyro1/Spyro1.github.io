@@ -32,7 +32,9 @@ export function meta({ loaderData }: Route.MetaArgs) {
     { property: "og:description", content: meta.description },
     { property: "og:type", content: "website" },
     { property: "og:locale", content: meta.ogLocale },
-    { property: "og:image", content: "/images/logo.png" },
+    { property: "og:image", content: "/images/banner.png" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:image", content: "/images/banner.png" },
   ];
 }
 
@@ -47,8 +49,7 @@ export default function Cv({ loaderData }: Route.ComponentProps) {
 
   return (
     <ContentProvider lang={loaderData.lang}>
-      <PageLayout>
-        <Hero />
+      <PageLayout hero={<Hero />}>
         <Quote />
         <About />
         <Experience />

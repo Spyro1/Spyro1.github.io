@@ -15,7 +15,7 @@ export function Skills() {
               {category.items.map((skill) => {
                 const name = typeof skill === "string" ? skill : skill[lang];
                 return (
-                  <li key={name} className="border border-gray/40 px-2 py-0.5 text-sm text-white">
+                  <li key={name} className="border border-line bg-gray-op px-2.5 py-1 text-sm text-white">
                     {name}
                   </li>
                 );

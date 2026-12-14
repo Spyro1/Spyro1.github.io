@@ -3,13 +3,15 @@ import { Footer } from "./footer";
 import { Header } from "./header";
 import { MediaSidebar } from "./media-sidebar";
 
-export function PageLayout({ children }: { children: ReactNode }) {
+/** `hero` spans the full window width; `children` sit in the centred column. */
+export function PageLayout({ hero, children }: { hero?: ReactNode; children: ReactNode }) {
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
       <MediaSidebar />
-      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-28 px-4 py-12">
-        {children}
+      <main className="flex-1">
+        {hero}
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-32 px-4 py-24">{children}</div>
       </main>
       <Footer />
     </div>

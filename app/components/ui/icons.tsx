@@ -73,17 +73,97 @@ export const CloseIcon = (props: IconProps) => (
   </Icon>
 );
 
-/** Decorative dot grid from the original site. */
-export function Dots({ className, rows = 5 }: { className?: string; rows?: number }) {
-  const size = rows * 24 - 16;
+export const ArrowRightIcon = (props: IconProps) => (
+  <Icon {...props}>
+    <path d="M5 12h14M13 6l6 6-6 6" />
+  </Icon>
+);
+
+/** White dot grid, as in the corners of the banner. */
+export function Dots({
+  className,
+  cols = 6,
+  rows = 3,
+}: {
+  className?: string;
+  cols?: number;
+  rows?: number;
+}) {
+  const gap = 24;
+  const width = (cols - 1) * gap + 6;
+  const height = (rows - 1) * gap + 6;
   return (
     <svg
-      viewBox={`0 0 ${size} ${size}`}
+      viewBox={`0 0 ${width} ${height}`}
+      width={width / 1.5}
       aria-hidden="true"
-      className={cn("fill-gray", className)}
+      className={cn("fill-white", className)}
     >
-      {Array.from({ length: rows * rows }, (_, i) => (
-        <circle key={i} cx={4 + (i % rows) * 24} cy={4 + Math.floor(i / rows) * 24} r={4} />
+      {Array.from({ length: cols * rows }, (_, i) => (
+        <circle key={i} cx={3 + (i % cols) * gap} cy={3 + Math.floor(i / cols) * gap} r={3} />
+      ))}
+    </svg>
+  );
+}
+
+type Point = readonly [number, number];
+type Mesh = {
+  viewBox: string;
+  points: Point[];
+  triangles: Array<readonly [number, number, number]>;
+};
+
+/** Low-poly line art like the banner's corners. Coordinates are hand-placed. */
+const meshes = {
+  corner: {
+    viewBox: "0 0 320 240",
+    points: [
+      [0, 8], [70, 0], [160, 0], [230, 34], [44, 74], [118, 52], [190, 96],
+      [0, 128], [78, 146], [140, 124], [24, 214], [104, 236],
+    ],
+    triangles: [
+      [0, 1, 4], [1, 5, 4], [1, 2, 5], [2, 3, 5], [5, 3, 6], [4, 5, 9], [5, 6, 9],
+      [0, 4, 7], [4, 8, 7], [4, 9, 8], [7, 8, 10], [8, 9, 11], [8, 10, 11], [9, 6, 11],
+    ],
+  },
+  polyhedron: {
+    viewBox: "0 0 360 400",
+    points: [
+      [200, 0], [330, 30], [360, 120], [120, 60], [250, 110], [40, 140], [170, 190],
+      [300, 220], [360, 300], [90, 280], [220, 320], [0, 330], [140, 400], [300, 400], [360, 400],
+    ],
+    triangles: [
+      [0, 1, 4], [0, 3, 4], [1, 2, 4], [3, 5, 6], [3, 4, 6], [4, 2, 7], [4, 6, 7], [2, 8, 7],
+      [5, 9, 6], [6, 9, 10], [6, 7, 10], [7, 8, 10], [5, 11, 9], [11, 12, 9], [9, 12, 10],
+      [10, 12, 13], [10, 13, 8], [8, 13, 14],
+    ],
+  },
+} satisfies Record<string, Mesh>;
+
+export function Wireframe({
+  variant = "corner",
+  className,
+}: {
+  variant?: keyof typeof meshes;
+  className?: string;
+}) {
+  const { viewBox, points, triangles }: Mesh = meshes[variant];
+  // Each triangle edge once, so shared edges are not drawn twice.
+  const edges = new Map<string, readonly [Point, Point]>();
+  for (const [a, b, c] of triangles) {
+    for (const [i, j] of [[a, b], [b, c], [a, c]]) {
+      edges.set(`${Math.min(i, j)}-${Math.max(i, j)}`, [points[i], points[j]]);
+    }
+  }
+  return (
+    <svg
+      viewBox={viewBox}
+      aria-hidden="true"
+      fill="none"
+      className={cn("stroke-white", className)}
+    >
+      {[...edges].map(([key, [[x1, y1], [x2, y2]]]) => (
+        <line key={key} x1={x1} y1={y1} x2={x2} y2={y2} vectorEffect="non-scaling-stroke" />
       ))}
     </svg>
   );

@@ -7,11 +7,11 @@ type SectionProps = {
   children: ReactNode;
 };
 
-/** Page section with the "#title ———" heading. */
+/** Page section with a bold uppercase heading and an amber bar. */
 export function Section({ id, title, children }: SectionProps) {
   return (
     <section id={id} aria-labelledby={`${id}-heading`}>
-      <h2 id={`${id}-heading`} className="heading mb-10">
+      <h2 id={`${id}-heading`} className="heading mb-12">
         {title}
       </h2>
       {children}

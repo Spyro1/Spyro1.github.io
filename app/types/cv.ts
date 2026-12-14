@@ -24,9 +24,6 @@ export type ProjectId = FeaturedProjectId | OtherProjectId;
 export type SkillCategoryId = "languages" | "backend" | "frontend" | "devops" | "ai" | "spoken";
 export type LinkKind = "live" | "github" | "gitlab";
 
-/** Plain text, or text rendered in the accent color. */
-export type RichText = Array<string | { highlight: string }>;
-
 type TimelineItem = {
   period: string;
   title: string;
@@ -42,9 +39,12 @@ export type CvContent = {
   meta: { title: string; description: string; ogLocale: string };
   nav: Record<NavSectionId, string> & { menu: string; language: string };
   hero: {
-    /** Small line above the title: name and role. */
+    /** Small line above the name. */
     eyebrow: string;
-    title: RichText;
+    /** Shown in the amber label under the name. */
+    role: string;
+    /** Accessible name of the tech logo list. */
+    stackLabel: string;
     description: string;
     status: string;
     contactCta: string;
@@ -82,6 +82,8 @@ export type CvContent = {
     description: string;
     boxTitle: string;
     photoAlt: string;
+    bannerAlt: string;
+    linkedinCta: string;
   };
   footer: { description: string; links: string; copyright: (year: number) => string };
 };

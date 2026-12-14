@@ -9,21 +9,22 @@ export default {
     ogLocale: "en_US",
   },
   nav: {
-    about: "about-me",
+    about: "about me",
     experience: "experience",
     projects: "projects",
     skills: "skills",
-    contact: "contacts",
+    contact: "contact",
     menu: "Menu",
     language: "Language",
   },
   hero: {
-    eyebrow: "Marton Szenes · Budapest",
-    title: ["Passionate ", { highlight: "Full-Stack Developer" }],
+    eyebrow: "",
+    role: "Full-Stack Developer",
+    stackLabel: "Main stack",
     description:
-      "C# .NET and Angular at Evosoft, Python and React for the student community at BME. One of my services has more than 10,000 users in production.",
+      "C# .NET and Angular at Evosoft, Python and React for the student community at BME. With over 10,000 users using my services in production.",
     status: "Learn | Build | Succeed",
-    contactCta: "Get in touch =>",
+    contactCta: "Get in touch",
     downloadCv: "Download CV",
     photoAlt: "Portrait of Marton Szenes",
   },
@@ -32,7 +33,7 @@ export default {
     author: "Kent Beck",
   },
   about: {
-    heading: "about-me",
+    heading: "about me",
     paragraphs: [
       "I'm a Computer Engineering student at the Budapest University of Technology and Economics (BME), graduating in January 2027. Alongside my studies I work part-time as a full-stack engineer at Evosoft, writing C# .NET services and Angular features for industrial management software.",
       "Most of my side projects come from KSZK, the student IT group I've been part of since 2024. Several services I wrote there are in production, including a mailing list service with more than 10,000 users.",
@@ -148,7 +149,7 @@ export default {
         description: "A responsive website for a financial advisor, with a contact form.",
       },
     },
-    links: { live: "Live =>", github: "GitHub =>", gitlab: "GitLab =>" },
+    links: { live: "Live", github: "GitHub", gitlab: "GitLab" },
   },
   skills: {
     heading: "skills",
@@ -182,12 +183,14 @@ export default {
     ],
   },
   contact: {
-    heading: "contacts",
+    heading: "contact",
     title: "Let's talk",
     description:
       "I'm open to full-stack and backend roles, and to freelance projects. Email is the quickest way to reach me, but you can also find me on LinkedIn.",
     boxTitle: "Reach me here",
     photoAlt: "Marton Szenes laughing",
+    bannerAlt: "Marton Szenes, Full-Stack Developer: Python, React, C# .NET, Angular",
+    linkedinCta: "Connect on LinkedIn",
   },
   footer: {
     description: "Full-stack software engineer in Budapest.",
