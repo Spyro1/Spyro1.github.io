@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "humanizer": {
+      "source": "Tekkiiiii/the-agency",
+      "sourceType": "github",
+      "skillPath": "skills/humanizer/SKILL.md",
+      "computedHash": "de8d45cd2ecc42306db7567f596d5ec51a5b09a0da568c018fecc9cfdfc4dc6c"
+    },
+    "hungarian-humanizer": {
+      "source": "bencium/bencium-marketplace",
+      "sourceType": "github",
+      "skillPath": "hungarian-humanizer/skills/hungarian-humanizer/SKILL.md",
+      "computedHash": "61237de39bde86b185e43a54ef9044fa3a3199787f115b86ed3b1e63911848f2"
+    },
+    "portfolio-builder": {
+      "source": "aicodedecode/awesome-muse-skills",
+      "sourceType": "github",
+      "skillPath": "skills/portfolio-builder/SKILL.md",
+      "computedHash": "6e1dff12e5f095a2e69f81ebb671a60139ab5aa89ce233017670becccf782499"
+    }
+  }
+}
