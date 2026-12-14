@@ -3,8 +3,9 @@ import type { CvContent } from "~/types/cv";
 export default {
   fullName: "Marton Szenes",
   meta: {
-    title: "Marton Szenes - Software Engineer and Web Developer",
-    description: "I produce quality projects with intelligent solutions and creativity",
+    title: "Marton Szenes | Full-Stack Software Engineer",
+    description:
+      "Full-stack software engineer in Budapest. I build web apps and backend services with C# .NET, Python, Angular and React.",
     ogLocale: "en_US",
   },
   nav: {
@@ -17,55 +18,60 @@ export default {
     language: "Language",
   },
   hero: {
-    title: [
-      "I'm a ",
-      { highlight: "software engineer" },
-      " and a ",
-      { highlight: "full-stack" },
-      " web-developer",
-    ],
-    description: "I produce quality projects with intelligent solutions and creativity",
+    eyebrow: "Marton Szenes · Budapest",
+    title: ["Passionate ", { highlight: "Full-Stack Developer" }],
+    description:
+      "C# .NET and Angular at Evosoft, Python and React for the student community at BME. One of my services has more than 10,000 users in production.",
     status: "Learn | Build | Succeed",
-    contactCta: "Contact ME =>",
+    contactCta: "Get in touch =>",
     downloadCv: "Download CV",
     photoAlt: "Portrait of Marton Szenes",
   },
   quote: {
-    text: "Time travel is hard. So is CSS grid.",
-    author: "Doctor Who",
+    text: "Make it work, make it right, make it fast.",
+    author: "Kent Beck",
   },
   about: {
     heading: "about-me",
     paragraphs: [
-      "I am a dedicated and logic-oriented computer science student currently in my third year at Budapest University of Technology and Economics (BME), pursuing a Bachelor's degree in Computer Science Engineering.",
-      "I have a genuine passion for dissecting intricate problems, spending hours pondering complex challenges that push my intellectual limits. Although these endeavors can be mentally demanding, the thrill of arriving at an elegant solution is incredibly rewarding.",
-      "My academic and project experiences have sharpened my skills in software engineering, project management, and both frontend and backend web development. I believe in continuous learning and staying updated with the latest technologies and best practices to further expand my skills.",
+      "I'm a Computer Engineering student at the Budapest University of Technology and Economics (BME), graduating in January 2027. Alongside my studies I work part-time as a full-stack engineer at Evosoft, writing C# .NET services and Angular features for industrial management software.",
+      "Most of my side projects come from KSZK, the student IT group I've been part of since 2024. Several services I wrote there are in production, including a mailing list service with more than 10,000 users.",
+      "I like owning a problem from start to finish: the data model, the API, the UI and the pipeline that deploys it. When it comes to experience, I'd rather point to what I've built and who uses it than count years.",
     ],
     stats: {
-      yearsCoding: "Years Coding",
-      projectsCompleted: "Projects Completed",
-      technologies: "Technologies",
+      yearsCoding: "Years coding",
+      usersServed: "Users in production",
+      projects: "Projects built",
     },
-    studying: { label: "Currently Studying", detail: "BME Computer Science" },
+    studying: { label: "Currently studying", detail: "Computer Engineering BSc, BME" },
+    photoAlt: "Marton Szenes smiling, in a checked shirt",
   },
   experience: {
     heading: "experience",
     items: [
       {
-        period: "2025 - Present",
+        period: "Jun 2025 - Present",
         title: "Full-Stack Software Engineer",
-        place: "Evosoft Hungary Kft.",
+        place: "Evosoft Hungary Kft. · Budapest",
         description:
-          "Working on large micro-service architecture projects as a full-stack developer. My main responsibilities include developing and maintaining backend services in C# .NET, implementing new features, fixing bugs and optimizing existing code, as well as upgrading the UI and improving the user experience of our web applications.",
-        tags: ["Full-Stack Development", "C# .NET", "Angular", "Scrum"],
+          "I work on industrial management software built from microservices: backend services in C# .NET, frontend features in Angular, and upkeep of older WinForms applications. I also maintain the CI/CD pipelines (PowerShell on Jenkins, plus GitLab and Azure DevOps automations), and I designed and built an AI agent that reviews pull requests automatically.",
+        tags: ["C# .NET", "Angular", "Microservices", "CI/CD", "Azure DevOps", "AI agents"],
+      },
+      {
+        period: "Jun 2024 - Present",
+        title: "Full-Stack Developer (freelance, part-time)",
+        place: "Self-employed · Budapest",
+        description:
+          "I build custom web applications and services for clients and take them from the first idea to production. That usually means authentication with role-based access control, third-party API integrations, Docker deployments and automated database migrations.",
+        tags: ["Python", "C# .NET", "React", "Docker", "CI/CD"],
       },
       {
         period: "2024 - Present",
-        title: "Developer Team Member & Former DevTeam Leader",
-        place: "KSZK BME",
+        title: "DevTeam Leader (2025 - 2026) & System Administrator",
+        place: "KSZK, Schönherz dormitory · BME",
         description:
-          "As Developer Team Leader, I oversaw the software development lifecycle of internal services and community platforms within the dormitory's IT organization, including technical architecture planning, team and project management. Today I'm a Developer Team Member, contributing to projects such as the BecskasszaSCH 2 system, the BeleptetosCH frontend and the Levlista-service backend.",
-        tags: ["Team Leadership", "Project Management", "Python FastAPI", "React TS"],
+          "As DevTeam leader I planned the architecture of our projects and coordinated the developers working on them, and I volunteer as a system administrator. My own work there includes the AdminSCH mailing list and notification services, the BeléptetőSCH frontend and KasszaSCH.",
+        tags: ["Team leadership", "Python FastAPI", "React TS", "System administration"],
       },
     ],
   },
@@ -73,89 +79,118 @@ export default {
     heading: "education",
     items: [
       {
-        period: "2023 - Present",
-        title: "Bachelor of Science in Computer Science Engineering",
+        period: "Sep 2023 - Jan 2027 (expected)",
+        title: "BSc in Computer Engineering",
         place: "Budapest University of Technology and Economics (BME)",
         description:
-          "Currently in my third year of Software Engineering, focusing on new software techniques, data structures, and full-stack web development to deepen my knowledge in a wide range of areas.",
+          "Graduating in January 2027. Most of the projects below started during my university years, through KSZK.",
       },
     ],
   },
   projects: {
     heading: "projects",
+    moreHeading: "Smaller projects",
+    present: "Present",
+    screenshotAlt: (name) => `Screenshot of ${name}`,
     items: {
-      levlista: {
-        name: "Levlista-service",
+      kassza: {
+        name: "KasszaSCH",
         description:
-          "A Python FastAPI backend service for managing Google Group mailing lists. It integrates into the AdminSCH micro-service architecture, providing REST API endpoints for list management, user subscriptions and administrative controls. With over 16,000 users relying on it, it is one of the most significant projects of my career so far.",
+          "A balance and transaction system for student groups, which I designed and built. Members buy from their group's stock using an internal balance, group leaders manage items and prices, balances settle automatically, and role-based access control decides who can do what. It replaces BecskasszaSCH 2.",
+      },
+      levlista: {
+        name: "Mailing List Manager",
+        description:
+          "A backend service in AdminSCH that manages mailing lists through the Google Admin SDK and Microsoft Exchange. It serves more than 10,000 users in production.",
+      },
+      notification: {
+        name: "Notification Service",
+        description:
+          "Another AdminSCH service. Other projects send email and webhook notifications to users through it, so they don't have to build their own. Each project gets its own events, message templates and API keys.",
       },
       belepteto: {
-        name: "BeleptetosCH",
+        name: "BeléptetőSCH",
         description:
-          "Frontend development for an access control system in 2026, focused on clear interfaces, a consistent user experience and responsive layouts for everyday operational use.",
+          "The dormitory's access control system. As part of a 15-person team, I built and maintain its React TypeScript frontend.",
       },
       becskassza: {
         name: "BecskasszaSCH 2",
         description:
-          "A comprehensive admin and transaction management system developed for KSZK BME. Features secure user authentication, financial transaction tracking, administrative dashboard, and real-time reporting capabilities. Built with Python Flask framework and PostgreSQL database.",
+          "The predecessor of KasszaSCH: a Flask web app where a student group keeps track of its items, transactions and members, with an admin dashboard for group leaders.",
       },
       sprinkle: {
-        name: "Automatic Sprinkle System",
+        name: "Automatic Sprinkler System",
         description:
-          "An innovative IoT solution for automated garden irrigation. Features real-time clock scheduling, TFT display interface for easy configuration, soil moisture sensors for intelligent watering decisions, and weather-responsive controls.",
+          "An Arduino controller for garden sprinklers. It switches the water through relays on a schedule kept by a real-time clock, and you set it up on a TFT screen with an automatic mode, saved profiles and a test mode.",
+      },
+      kareoq: {
+        name: "KareoQ",
+        description: "A virtual queue for karaoke events: singers sign up and can see when it's their turn.",
+      },
+      gameOfLife: {
+        name: "Game of Life",
+        description: "Conway's Game of Life as an interactive desktop app.",
+      },
+      vaultVader: {
+        name: "Vault Vader",
+        description: "A password and note manager written in Java Swing.",
+      },
+      basicLite: {
+        name: "BASIC-Lite Interpreter",
+        description: "An interpreter for a small BASIC-like language, written in C++.",
+      },
+      sokoban: {
+        name: "Sokoban",
+        description: "The classic box-pushing puzzle, played in the terminal and written in C.",
       },
       luxus: {
         name: "Luxusfinance",
-        description:
-          "A professional, responsive website designed for a financial expert. Features modern design principles, smooth user experience, contact forms with backend processing, and SEO optimization.",
-      },
-      basicLite: {
-        name: "BASIC-lite Interpreter",
-        description:
-          "An interpreter for a simplified BASIC programming language built in C++. Features a complete CLI interface, expression evaluation, conditionals, loops, variable management and file I/O, with proper error handling and extensive unit tests.",
+        description: "A responsive website for a financial advisor, with a contact form.",
       },
     },
-    links: { live: "Live =>", github: "Github =>", gitlab: "GitLab =>" },
+    links: { live: "Live =>", github: "GitHub =>", gitlab: "GitLab =>" },
   },
   skills: {
     heading: "skills",
     categories: {
-      languages: "Programming Languages",
-      web: "Web Technologies",
-      frameworks: "Frameworks & Tools",
-      other: "Databases & Other",
+      languages: "Programming languages",
+      backend: "Backend",
+      frontend: "Frontend",
+      devops: "DevOps & tools",
+      ai: "AI-assisted development",
+      spoken: "Spoken languages",
     },
-    levels: { advanced: "Advanced", intermediate: "Intermediate", beginner: "Beginner" },
   },
   interests: {
     heading: "interests",
     items: [
       {
-        title: "Problem Solving",
+        title: "Software for my community",
         description:
-          "I love tackling complex algorithmic challenges and finding elegant solutions to difficult problems.",
+          "KSZK is the student IT group of BME's Schönherz dormitory. I led its DevTeam from 2025 to 2026 and still volunteer as a system administrator. We build and run services for the students who live there, such as AdminSCH, BeléptetőSCH for door access.",
       },
       {
-        title: "Continuous Learning",
+        title: "AI in the dev workflow",
         description:
-          "Always exploring new technologies, frameworks, and programming paradigms to stay current in the field.",
+          "At Evosoft I built an AI agent that reviews pull requests, and I use Claude Code and GitHub Copilot in my daily work. On my own projects I'm experimenting with multi-agent setups that plan larger changes before any code gets written.",
       },
       {
-        title: "Hardware Projects",
+        title: "Piano, karaoke and sci-fi",
         description:
-          "Enjoy working with Arduino and embedded systems to create practical IoT solutions.",
+          "When I'm not at a computer keyboard, I'm usually at a piano. Otherwise you'll find me at a karaoke night or halfway through another sci-fi series.",
       },
     ],
   },
   contact: {
     heading: "contacts",
-    title: "Let's Work Together",
+    title: "Let's talk",
     description:
-      "I'm always interested in new opportunities and exciting projects. If my background has piqued your interest, please feel free to contact me.",
-    boxTitle: "Message me here",
+      "I'm open to full-stack and backend roles, and to freelance projects. Email is the quickest way to reach me, but you can also find me on LinkedIn.",
+    boxTitle: "Reach me here",
+    photoAlt: "Marton Szenes laughing",
   },
   footer: {
-    description: "I'm a software engineer and a full-stack web-developer",
+    description: "Full-stack software engineer in Budapest.",
     links: "Links",
     copyright: (year) => `© Copyright ${year}. Made by Marton Szenes`,
   },

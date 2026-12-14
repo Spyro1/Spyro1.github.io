@@ -14,7 +14,7 @@ export function Footer() {
               <img src="/images/logo.png" alt="" className="size-6" />
               {t.fullName}
             </a>
-            <a href={`mailto:${profile.email}`} className="text-gray transition-colors hover:text-white">
+            <a href={`mailto:${profile.email}`} className="break-all text-gray transition-colors hover:text-white">
               {profile.email}
             </a>
           </div>

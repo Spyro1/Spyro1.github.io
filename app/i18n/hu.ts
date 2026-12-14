@@ -3,8 +3,9 @@ import type { CvContent } from "~/types/cv";
 export default {
   fullName: "Szenes Márton",
   meta: {
-    title: "Szenes Márton - Szoftvermérnök és Webfejlesztő",
-    description: "Minőségi projekteket készítek okos megoldásokkal és kreativitással",
+    title: "Szenes Márton | Full-stack szoftvermérnök",
+    description:
+      "Budapesti full-stack szoftvermérnök vagyok. Webes alkalmazásokat és backend szolgáltatásokat fejlesztek C# .NET-ben, Pythonban, Angularban és Reactben.",
     ogLocale: "hu_HU",
   },
   nav: {
@@ -17,54 +18,61 @@ export default {
     language: "Nyelv",
   },
   hero: {
-    title: [
-      { highlight: "Szoftver-" },
-      " és ",
-      { highlight: "full-stack" },
-      " webfejlesztő vagyok",
-    ],
-    description: "Minőségi projekteket készítek okos megoldásokkal és kreativitással",
-    status: "Tanulj | Alkoss | Emelkedj ki",
-    contactCta: "Lépj kapcsolatba =>",
+    eyebrow: "Szenes Márton · Budapest",
+    title: ["Elhivatott ", { highlight: "full-stack fejlesztő" }],
+    description:
+      "Az Evosoftnál C# .NET-tel és Angularral dolgozom, a BME-s diákközösségnek Pythonban és Reactben fejlesztek. Az egyik szolgáltatásomat élesben több mint 10 000-en használják.",
+    status: "Tanulj | Építs | Fejlődj",
+    contactCta: "Írj nekem =>",
     downloadCv: "Önéletrajz letöltése",
+    cvLanguageNote: "(egyelőre csak angolul)",
     photoAlt: "Szenes Márton portréja",
   },
   quote: {
-    text: "Az időutazás nehéz. Akárcsak a CSS grid.",
-    author: "Doctor Who",
+    text: "Először működjön, aztán legyen jó, aztán legyen gyors.",
+    author: "Kent Beck",
   },
   about: {
     heading: "rólam",
     paragraphs: [
-      "Elhivatott és logikusan gondolkodó informatikus hallgató vagyok, jelenleg a Budapesti Műszaki és Gazdaságtudományi Egyetem (BME) harmadéves hallgatója, ahol mérnökinformatikus BSc diplomáért tanulok.",
-      "Szenvedélyesen vonzanak a bonyolult problémák, amikkel órákat el tudok tölteni megoldásukkal, melyek problémamegoldó képességem határait feszegetik. Bár ezek a feladatok mentálisan megterhelőek lehetnek, a precíz és tökéletes megoldás megtalálásának érzése nagyon jó tud lenni.",
-      "Az egyetemi és kszk-s projektjeim során rengeteg tapasztalatot szereztem a szoftvertervezés, projektmenedzsment, valamint a frontend és backend webfejlesztés területén is. Hiszek a folyamatos tanulásban és abban, hogy lépést tartsak a legújabb technológiákkal és folyton fejlesszem a készségeimet.",
+      "Mérnökinformatikát tanulok a BME-n, 2027 januárjában végzek. Mellette részmunkaidőben full-stack mérnök vagyok az Evosoftnál, ahol C# .NET-ben írok backendet és Angularban felületet ipari menedzsmentrendszerekhez.",
+      "A hobbiprojektjeim nagy része a KSZK-ban született, 2024 óta vagyok a kör tagja. Több ott írt szolgáltatásom is élesben fut, a levelezőlista-kezelőt például több mint 10 000-en használják.",
+      "Szeretem, ha egy feladatot az elejétől a végéig én viszek: az adatmodellt, az API-t, a felületet és a deployt is. Szívesebben mutatom meg, mit építettem és kik használják, mint hogy hány éve csinálom.",
     ],
     stats: {
-      yearsCoding: "Év Programozás",
-      projectsCompleted: "Befejezett Projekt",
-      technologies: "Technológia",
+      yearsCoding: "Év programozás",
+      usersServed: "Felhasználó élesben",
+      projects: "Megépített projekt",
     },
-    studying: { label: "Jelenleg tanulom", detail: "BME Mérnökinformatika" },
+    studying: { label: "Jelenlegi tanulmányok", detail: "Mérnökinformatikus BSc, BME" },
+    photoAlt: "Szenes Márton mosolyog, kockás ingben",
   },
   experience: {
     heading: "tapasztalat",
     items: [
       {
-        period: "2025 - jelenleg",
+        period: "2025. jún. - jelenleg",
         title: "Full-stack szoftvermérnök",
-        place: "Evosoft Hungary Kft.",
+        place: "Evosoft Hungary Kft. · Budapest",
         description:
-          "Nagy, mikroszolgáltatás-alapú projekteken dolgozom full-stack fejlesztőként. Fő feladataim közé tartozik a C# .NET alapú backend szolgáltatások fejlesztése és karbantartása, új funkciók készítése, hibajavítás és a meglévő kód optimalizálása. Emellett a felhasználói felületek fejlesztésén is dolgozom, hogy jobb felhasználói élményt nyújtsunk webes alkalmazásainkban.",
-        tags: ["Full-stack fejlesztés", "C# .NET", "Angular", "Scrum"],
+          "Mikroszolgáltatásokra épülő ipari menedzsmentrendszeren dolgozom. C# .NET-ben írok backend szolgáltatásokat, Angularban fejlesztem a felületet, és a régebbi WinForms alkalmazásokat is karbantartom. A CI/CD pipeline-ok is az én asztalom: PowerShell-szkriptek Jenkinsben, automatizálás GitLabon és Azure DevOpsban. Én terveztem és építettem meg azt az AI-ágenst is, amelyik automatikusan átnézi a pull requesteket.",
+        tags: ["C# .NET", "Angular", "Mikroszolgáltatások", "CI/CD", "Azure DevOps", "AI-ágensek"],
+      },
+      {
+        period: "2024. jún. - jelenleg",
+        title: "Full-stack fejlesztő (szabadúszó, részmunkaidő)",
+        place: "Szabadúszó · Budapest",
+        description:
+          "Egyedi webalkalmazásokat és szolgáltatásokat készítek ügyfeleknek, az első ötlettől az éles indulásig.",
+        tags: ["Python", "C# .NET", "React", "Docker", "CI/CD"],
       },
       {
         period: "2024 - jelenleg",
-        title: "Fejlesztő csapattag és korábbi DevTeam vezető",
-        place: "KSZK BME",
+        title: "DevTeam-vezető (2025 - 2026) és rendszergazda",
+        place: "KSZK, Schönherz Kollégium · BME",
         description:
-          "Korábbi Developer Team Leaderként a kollégiumi IT-szervezet belső szolgáltatásainak és közösségi platformjainak fejlesztési folyamatait koordináltam, beleértve a technikai architektúra-tervezést, a csapatmunkát és a projektmenedzsmentet. Jelenleg fejlesztő csapattagként dolgozom különböző projekteken, például a BecskasszaSCH 2 rendszeren, a BeléptetősCH frontendjén és a Levlista-service backendjén.",
-        tags: ["Csapatvezetés", "Projektmenedzsment", "Python FastAPI", "React TS"],
+          "DevTeam-vezetőként én terveztem a projektek architektúráját, és én fogtam össze a rajtuk dolgozó fejlesztőket. Emellett rendszergazda is vagyok. Én írtam például az AdminSCH levelezőlista- és értesítési szolgáltatását, a BeléptetőSCH frontendjét és a KasszaSCH-t.",
+        tags: ["Csapatvezetés", "Python FastAPI", "React TS", "Rendszerüzemeltetés"],
       },
     ],
   },
@@ -72,89 +80,118 @@ export default {
     heading: "tanulmányok",
     items: [
       {
-        period: "2023 - Jelenleg",
+        period: "2023. szept. - 2027. jan. (várható)",
         title: "Mérnökinformatikus BSc",
         place: "Budapesti Műszaki és Gazdaságtudományi Egyetem (BME)",
         description:
-          "Jelenleg harmadéves, Mérnökinformatikus szakos hallgató vagyok, ahol újfajta szoftver technikák, tervezési folyamatok és full-stack webfejlesztés területére összpontosítva folyamatosan mélyítem tudásom.",
+          "2027 januárjában végzek. Az alábbi projektek többsége az egyetem mellett, a KSZK-ban készült.",
       },
     ],
   },
   projects: {
     heading: "projektek",
+    moreHeading: "Kisebb projektek",
+    present: "jelenleg",
+    screenshotAlt: (name) => `Képernyőkép: ${name}`,
     items: {
-      levlista: {
-        name: "Levlista-service",
+      kassza: {
+        name: "KasszaSCH",
         description:
-          "Python és FastAPI alapú backend szolgáltatás Google Group levelezőlisták kezelésére. Az AdminSCH mikroszolgáltatás-architektúrába illeszkedik, REST API végpontokat biztosít a listák, feliratkozások és adminisztrációs műveletek kezeléséhez. Több mint 16 000 felhasználó támaszkodik rá.",
+          "Egyenleg- és tranzakciókezelő rendszer köröknek, én terveztem és fejlesztettem. A tagok belső egyenlegből vásárolnak a kör készletéből, a termékeket és az árakat a körvezetők kezelik. Az egyenlegek automatikusan elszámolódnak, azt pedig, hogy ki mit tehet, szerepkörök döntik el. A BecskasszaSCH 2 utódja.",
+      },
+      levlista: {
+        name: "Levelezőlista-kezelő",
+        description:
+          "Az AdminSCH egyik backend szolgáltatása: a Google Admin SDK-n és a Microsoft Exchange-en keresztül kezeli a levelezőlistákat. Élesben több mint 10 000-en használják.",
+      },
+      notification: {
+        name: "Értesítési szolgáltatás",
+        description:
+          "Ez is AdminSCH-szolgáltatás: más projektek ezen keresztül küldenek e-mail- és webhook-értesítést a felhasználóknak, így nem kell saját megoldást írniuk. Minden projekt saját eseményeket, üzenetsablonokat és API-kulcsokat kap.",
       },
       belepteto: {
-        name: "BeléptetősCH",
+        name: "BeléptetőSCH",
         description:
-          "A BeléptetősCH beléptető rendszer frontend fejlesztése 2026-ban, ahol az átlátható felületekre, az egységes felhasználói élményre és a reszponzív kialakításra helyeztem a hangsúlyt.",
+          "A kollégium beléptetőrendszere. Egy 15 fős csapatban dolgozom rajta: a React TypeScript frontendet én építettem, és én is tartom karban.",
       },
       becskassza: {
         name: "BecskasszaSCH 2",
         description:
-          "Komplex adminisztrációs és tranzakciókezelő rendszer, amelyet a KSZK BME számára fejlesztettem. Biztonságos felhasználói azonosítás, pénzügyi tranzakció-követés, adminisztrációs kezelőfelület és valós idejű jelentéskészítés jellemzi. Python Flask keretrendszerrel és PostgreSQL adatbázissal készült.",
+          "A KasszaSCH elődje: Flaskes webalkalmazás, amiben egy kör nyilvántartja a termékeit, a tranzakcióit és a tagjait. A körvezetőknek admin felület is jár hozzá.",
       },
       sprinkle: {
-        name: "Automatikus öntözőrendszer",
+        name: "Automata öntözőrendszer",
         description:
-          "Innovatív IoT megoldás automatizált kerti öntözéshez. Valós idejű óraütemezés, TFT kijelzős kezelőfelület egyszerű beállításhoz, talajnedvesség-érzékelők okos öntözési döntésekhez, és időjárás-érzékeny vezérlés jellemzi.",
+          "Arduino-vezérlő kerti öntözőhöz. Relékkel kapcsolja a vizet, az időzítést egy RTC modul adja, beállítani pedig a TFT kijelzőn lehet. Van benne automata mód, menthető profilok és tesztmód is.",
+      },
+      kareoq: {
+        name: "KareoQ",
+        description: "Virtuális sor karaokeestekre: az énekesek feliratkoznak, és látják, mikor jönnek.",
+      },
+      gameOfLife: {
+        name: "Game of Life",
+        description: "Conway életjátéka interaktív asztali alkalmazásként.",
+      },
+      vaultVader: {
+        name: "Vault Vader",
+        description: "Jelszó- és jegyzetkezelő Java Swingben.",
+      },
+      basicLite: {
+        name: "BASIC-Lite Interpreter",
+        description: "Értelmező egy kis, BASIC-szerű nyelvhez, C++-ban írva.",
+      },
+      sokoban: {
+        name: "Sokoban",
+        description: "A klasszikus dobozt tologatós logikai játék terminálos változata, C-ben.",
       },
       luxus: {
         name: "Luxusfinance",
-        description:
-          "Professzionális, reszponzív weboldal pénzügyi szakértő számára. Modern design elvek, zökkenőmentes felhasználói élmény, kapcsolatfelvételi űrlapok háttérfeldolgozással, és SEO optimalizálás jellemzi.",
-      },
-      basicLite: {
-        name: "BASIC-lite Interpreter",
-        description:
-          "Programkód értelmező egyszerűsített BASIC programozási nyelvhez, C++-ban írva. Teljes CLI kezelőfelület, kifejezések kiértékelése, feltételes utasítások, ciklusok, változókezelés és fájl I/O jellemzi, hibakezeléssel és kiterjedt unit tesztekkel.",
+        description: "Reszponzív weboldal egy pénzügyi tanácsadónak, kapcsolatfelvételi űrlappal.",
       },
     },
-    links: { live: "Élő =>", github: "Github =>", gitlab: "GitLab =>" },
+    links: { live: "Élő =>", github: "GitHub =>", gitlab: "GitLab =>" },
   },
   skills: {
     heading: "készségek",
     categories: {
-      languages: "Programozási Nyelvek",
-      web: "Web Technológiák",
-      frameworks: "Keretrendszerek és Eszközök",
-      other: "Adatbázisok és Egyéb",
+      languages: "Programozási nyelvek",
+      backend: "Backend",
+      frontend: "Frontend",
+      devops: "DevOps és eszközök",
+      ai: "AI-támogatott fejlesztés",
+      spoken: "Beszélt nyelvek",
     },
-    levels: { advanced: "Haladó", intermediate: "Közepes", beginner: "Kezdő" },
   },
   interests: {
     heading: "érdeklődés",
     items: [
       {
-        title: "Problémamegoldás",
+        title: "Szoftver a közösségnek",
         description:
-          "Szeretem az összetett és új ismeretet jelentő kihívásokat és azt, amikor elegáns, valamint precíz megoldásokat találhatok nehéz problémákra.",
+          "A KSZK a Schönherz Kollégium számítástechnikai köre. 2025 és 2026 között én vezettem a DevTeamet, rendszergazdaként pedig ma is önkéntes vagyok. A kollégistáknak fejlesztünk és üzemeltetünk szolgáltatásokat, ilyen például az AdminSCH és a beléptetéshez használt BeléptetőSCH.",
       },
       {
-        title: "Folyamatos tanulás",
+        title: "AI a fejlesztésben",
         description:
-          "Mindig új technológiákat, keretrendszereket és programozási módszereket fedezek fel, hogy naprakész maradjak a területen.",
+          "Az Evosoftnál építettem egy AI-ágenst, ami átnézi a pull requesteket, a napi munkához pedig Claude Code-ot és GitHub Copilotot használok. A saját projektjeimen több ágensből álló rendszerekkel kísérletezem: ezek a nagyobb változtatásokat még kódírás előtt megtervezik.",
       },
       {
-        title: "Hardware projektek",
+        title: "Zongora, karaoke, sci-fi",
         description:
-          "Szeretek Arduino és beágyazott rendszerekkel dolgozni, hogy praktikus IoT megoldásokat hozzak létre.",
+          "Ha épp nem a számítógép billentyűzeténél ülök, akkor jó eséllyel a zongoráénál. Ha ott sem, akkor egy karaokeesten vagyok, vagy épp egy újabb sci-fi sorozat közepén tartok.",
       },
     ],
   },
   contact: {
     heading: "kapcsolat",
-    title: "Dolgozzunk együtt",
+    title: "Beszéljünk",
     description:
-      "Mindig nyitott vagyok új lehetőségekre és izgalmas projektekre. Ha felkeltette érdeklődését a munkám, kérem, nyugodtan keressen meg.",
-    boxTitle: "Írjon nekem",
+      "Full-stack és backend pozíciók érdekelnek, és szabadúszó projektekre is nyitott vagyok. E-mailben érsz el a leggyorsabban, de LinkedInen is megtalálsz.",
+    boxTitle: "Itt érsz el",
+    photoAlt: "Szenes Márton nevet",
   },
   footer: {
-    description: "Szoftvermérnök és full-stack webfejlesztő",
+    description: "Full-stack szoftvermérnök, Budapest.",
     links: "Linkek",
     copyright: (year) => `© Copyright ${year}. Készítette: Szenes Márton`,
   },

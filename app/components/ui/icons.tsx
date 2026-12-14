@@ -51,6 +51,16 @@ export const DownloadIcon = (props: IconProps) => (
   </Icon>
 );
 
+/** A page with a person on it: the CV / résumé. */
+export const CvIcon = (props: IconProps) => (
+  <Icon {...props}>
+    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z" />
+    <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+    <circle cx="12" cy="12" r="2" />
+    <path d="M15.5 18a3.5 3.5 0 0 0-7 0" />
+  </Icon>
+);
+
 export const MenuIcon = (props: IconProps) => (
   <Icon {...props}>
     <path d="M4 6h16M4 12h16M4 18h16" />

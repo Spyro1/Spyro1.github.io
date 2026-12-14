@@ -1,7 +1,7 @@
 import { profile } from "~/data/profile";
 import { useContent } from "~/i18n";
 import { cn } from "~/lib/utils";
-import { DownloadIcon, GithubIcon, LinkedinIcon, MailIcon } from "~/components/ui/icons";
+import { CvIcon, GithubIcon, LinkedinIcon, MailIcon } from "~/components/ui/icons";
 
 type SocialLinksProps = {
   vertical?: boolean;
@@ -33,8 +33,8 @@ export function SocialLinks({ vertical = false, withCv = false, className }: Soc
       </li>
       {withCv && (
         <li>
-          <a href={profile.cv[lang]} download aria-label={t.hero.downloadCv} className={linkClass}>
-            <DownloadIcon className="size-6" />
+          <a href={profile.cv[lang]} download={profile.cvFileName} aria-label={t.hero.downloadCv} className={linkClass}>
+            <CvIcon className="size-6" />
           </a>
         </li>
       )}

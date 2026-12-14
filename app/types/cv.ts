@@ -4,15 +4,24 @@ export type Localized<T> = Record<Locale, T>;
 
 export type NavSectionId = "about" | "experience" | "projects" | "skills" | "contact";
 export type SectionId = NavSectionId | "education" | "interests";
-export type ProjectId =
+/** Projects shown as large cards with a screenshot. */
+export type FeaturedProjectId =
+  | "kassza"
   | "levlista"
+  | "notification"
   | "belepteto"
   | "becskassza"
-  | "sprinkle"
-  | "luxus"
-  | "basicLite";
-export type SkillCategoryId = "languages" | "web" | "frameworks" | "other";
-export type SkillLevel = "advanced" | "intermediate" | "beginner";
+  | "sprinkle";
+/** Smaller projects listed without a screenshot. */
+export type OtherProjectId =
+  | "kareoq"
+  | "gameOfLife"
+  | "vaultVader"
+  | "basicLite"
+  | "sokoban"
+  | "luxus";
+export type ProjectId = FeaturedProjectId | OtherProjectId;
+export type SkillCategoryId = "languages" | "backend" | "frontend" | "devops" | "ai" | "spoken";
 export type LinkKind = "live" | "github" | "gitlab";
 
 /** Plain text, or text rendered in the accent color. */
@@ -33,31 +42,38 @@ export type CvContent = {
   meta: { title: string; description: string; ogLocale: string };
   nav: Record<NavSectionId, string> & { menu: string; language: string };
   hero: {
+    /** Small line above the title: name and role. */
+    eyebrow: string;
     title: RichText;
     description: string;
     status: string;
     contactCta: string;
     downloadCv: string;
+    /** Shown next to the CV link when the CV is not available in this language. */
+    cvLanguageNote?: string;
     photoAlt: string;
   };
   quote: { text: string; author: string };
   about: {
     heading: string;
     paragraphs: string[];
-    stats: { yearsCoding: string; projectsCompleted: string; technologies: string };
+    stats: { yearsCoding: string; usersServed: string; projects: string };
     studying: { label: string; detail: string };
+    photoAlt: string;
   };
   experience: { heading: string; items: TimelineItem[] };
   education: { heading: string; items: TimelineItem[] };
   projects: {
     heading: string;
+    moreHeading: string;
+    present: string;
     items: Record<ProjectId, { name: string; description: string }>;
     links: Record<LinkKind, string>;
+    screenshotAlt: (name: string) => string;
   };
   skills: {
     heading: string;
     categories: Record<SkillCategoryId, string>;
-    levels: Record<SkillLevel, string>;
   };
   interests: { heading: string; items: Array<{ title: string; description: string }> };
   contact: {
@@ -65,6 +81,7 @@ export type CvContent = {
     title: string;
     description: string;
     boxTitle: string;
+    photoAlt: string;
   };
   footer: { description: string; links: string; copyright: (year: number) => string };
 };
