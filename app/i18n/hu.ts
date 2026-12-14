@@ -38,7 +38,7 @@ export default {
     paragraphs: [
       "Mérnökinformatikát tanulok a BME-n, 2027 januárjában végzek. Mellette részmunkaidőben full-stack mérnök vagyok az Evosoftnál, ahol C# .NET-ben írok backendet és Angularban felületet ipari menedzsmentrendszerekhez.",
       "A hobbiprojektjeim nagy része a KSZK-ban született, 2024 óta vagyok a kör tagja. Több ott írt szolgáltatásom is élesben fut, a levelezőlista-kezelőt például több mint 10 000-en használják.",
-      "Szeretem a feladatokat az elejétől a végéig kézben tartani: az adatmodellt, az API-t, a felületet és a deployt is. Szívesebben mutatom meg, mit építettem és kik használják, mint hogy hány éve csinálom.",
+      "Szeretem, ha egy feladat elejétől a végéig az enyém: az adatmodell, az API, a felület és a deploy is. Szívesebben mutatom meg, mit építettem és kik használják, mint hogy hány éve csinálom.",
     ],
     stats: {
       yearsCoding: "Év programozás",
@@ -56,7 +56,7 @@ export default {
         title: "Full-stack szoftvermérnök",
         place: "Evosoft Hungary Kft. · Budapest",
         description:
-          "Mikroszolgáltatásokra épülő ipari menedzsmentrendszeren dolgozom. C# .NET-ben írok backend szolgáltatásokat, Angularban fejlesztem a felületet, és a régebbi WinForms alkalmazásokat is karbantartom. A CI/CD pipeline-ok is az én asztalom: PowerShell-szkriptek Jenkinsben, automatizálás GitLabon és Azure DevOpsban. Megterveztem és megépítettem azt az AI-ágenst is, amelyik automatikusan átnézi a pull requesteket.",
+          "Mikroszolgáltatásokra épülő ipari menedzsmentrendszeren dolgozom. C# .NET-ben írok backend szolgáltatásokat, Angularban fejlesztem a felületet, és karbantartok néhány régebbi WinForms-alkalmazást is. Automatizációs CI/CD pipeline-okkal is foglalkozom: PowerShell-szkriptek Jenkinsben, automatizálás GitLabon és Azure DevOpsban. Terveztem és építettem egy AI-ágenst is, ami automatikusan átnézi a pull requesteket.",
         tags: ["C# .NET", "Angular", "Mikroszolgáltatások", "CI/CD", "Azure DevOps", "AI-ágensek"],
       },
       {
@@ -72,7 +72,7 @@ export default {
         title: "DevTeam-vezető (2025 - 2026) és rendszergazda",
         place: "KSZK, Schönherz Kollégium · BME",
         description:
-          "DevTeam-vezetőként megterveztem a projektek architektúráját, és összefogtam a rajtuk dolgozó fejlesztőket. Emellett rendszergazda is vagyok. Többek között az AdminSCH levelezőlista- és értesítési szolgáltatását, a BeléptetőSCH frontendjét és a KasszaSCH-t írtam.",
+          "DevTeam-vezetőként megterveztem a projektjeink architektúráját, és összefogtam a rajtuk dolgozó fejlesztőket. Rendszergazda is vagyok. Többek között az AdminSCH levelezőlista- és értesítési szolgáltatását, a BeléptetőSCH frontendjét és a KasszaSCH-t is én írtam.",
         tags: ["Csapatvezetés", "Python FastAPI", "React TS", "Rendszerüzemeltetés"],
       },
     ],
@@ -98,12 +98,12 @@ export default {
       kassza: {
         name: "KasszaSCH",
         description:
-          "Köröknek terveztem és fejlesztettem ezt az egyenleg- és tranzakciókezelő rendszert. A tagok belső egyenlegből vásárolnak a kör készletéből, a termékeket és az árakat a körvezetők kezelik. Az egyenlegek automatikusan elszámolódnak, azt pedig, hogy ki mit tehet, szerepkörök döntik el. A BecskasszaSCH 2 utódja.",
+          "Köröknek terveztem és fejlesztettem ezt az egyenleg- és tranzakciókezelő rendszert. A tagok belső egyenlegből vásárolnak a kör készletéből, a termékeket és az árakat pedig a körvezetők állítják be. Az egyenlegek automatikusan elszámolódnak, azt pedig, hogy ki mit tehet, szerepkörök döntik el. A BecskasszaSCH 2 utódja.",
       },
       levlista: {
         name: "Levelezőlista-kezelő",
         description:
-          "Az AdminSCH egyik backend szolgáltatása: a Google Admin SDK-n és a Microsoft Exchange-en keresztül kezeli a levelezőlistákat. Élesben több mint 10 000-en használják.",
+          "Az AdminSCH egyik backend szolgáltatása, ami a Google Admin SDK-n és a Microsoft Exchange-en keresztül kezeli a levelezőlistákat. Élesben több mint 10 000-en használják.",
       },
       notification: {
         name: "Értesítési szolgáltatás",
@@ -113,7 +113,7 @@ export default {
       belepteto: {
         name: "BeléptetőSCH",
         description:
-          "A kollégium beléptetőrendszere. Egy 15 fős csapatban dolgozom rajta: a React TypeScript frontendet én építettem, és karban is tartom.",
+          "A kollégium beléptetőrendszere. Egy 15 fős csapatban dolgozom rajta: a React TypeScript frontendet én építettem, és azóta is karbantartom.",
       },
       becskassza: {
         name: "BecskasszaSCH 2",

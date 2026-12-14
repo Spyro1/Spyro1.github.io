@@ -18,6 +18,12 @@
       "sourceType": "github",
       "skillPath": "skills/portfolio-builder/SKILL.md",
       "computedHash": "6e1dff12e5f095a2e69f81ebb671a60139ab5aa89ce233017670becccf782499"
+    },
+    "unslop": {
+      "source": "TheOnlyFusionCube/potetos-for-everyone",
+      "sourceType": "github",
+      "skillPath": "skills/unslop/SKILL.md",
+      "computedHash": "456f265783be56dcff9a7c0644920d53a73708f03cbc0fd12c8975090d53b2d8"
     }
   }
 }

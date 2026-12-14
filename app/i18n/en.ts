@@ -22,7 +22,7 @@ export default {
     role: "Full-Stack Developer",
     stackLabel: "Main stack",
     description:
-      "C# .NET and Angular at Evosoft, Python and React for the student community at BME. With over 10,000 users using my services in production.",
+      "I write C# .NET and Angular at Evosoft, and Python and React for the student community at BME. One of my services has more than 10,000 users in production.",
     status: "Learn | Build | Succeed",
     contactCta: "Get in touch",
     downloadCv: "Download CV",
@@ -35,9 +35,9 @@ export default {
   about: {
     heading: "about me",
     paragraphs: [
-      "I'm a Computer Engineering student at the Budapest University of Technology and Economics (BME), graduating in January 2027. Alongside my studies I work part-time as a full-stack engineer at Evosoft, writing C# .NET services and Angular features for industrial management software.",
+      "I'm a Computer Engineering student at the Budapest University of Technology and Economics (BME), graduating in January 2027. Alongside my studies I work part-time as a full-stack engineer at Evosoft, where I write C# .NET services and Angular features for industrial management software.",
       "Most of my side projects come from KSZK, the student IT group I've been part of since 2024. Several services I wrote there are in production, including a mailing list service with more than 10,000 users.",
-      "I like owning a problem from start to finish: the data model, the API, the UI and the pipeline that deploys it. When it comes to experience, I'd rather point to what I've built and who uses it than count years.",
+      "I like owning a problem from start to finish: the data model, the API, the UI and the pipeline that deploys it. I'd rather show what I've built and who uses it than count years.",
     ],
     stats: {
       yearsCoding: "Years coding",
@@ -55,7 +55,7 @@ export default {
         title: "Full-Stack Software Engineer",
         place: "Evosoft Hungary Kft. · Budapest",
         description:
-          "I work on industrial management software built from microservices: backend services in C# .NET, frontend features in Angular, and upkeep of older WinForms applications. I also maintain the CI/CD pipelines (PowerShell on Jenkins, plus GitLab and Azure DevOps automations), and I designed and built an AI agent that reviews pull requests automatically.",
+          "I work on a microservice-based industrial management system. I write backend services in C# .NET and frontend features in Angular, and maintain legacy WinForms and WPF apps as well. I automate CI/CD pipelines too (PowerShell scripts on Jenkins, GitLab and Azure DevOps automations), and I designed and built an AI agent that reviews pull requests automatically.",
         tags: ["C# .NET", "Angular", "Microservices", "CI/CD", "Azure DevOps", "AI agents"],
       },
       {
@@ -63,7 +63,7 @@ export default {
         title: "Full-Stack Developer (freelance, part-time)",
         place: "Self-employed · Budapest",
         description:
-          "I build custom web applications and services for clients and take them from the first idea to production. That usually means authentication with role-based access control, third-party API integrations, Docker deployments and automated database migrations.",
+          "I build custom web applications and services for clients and take them from the first idea to production.",
         tags: ["Python", "C# .NET", "React", "Docker", "CI/CD"],
       },
       {
@@ -71,7 +71,7 @@ export default {
         title: "DevTeam Leader (2025 - 2026) & System Administrator",
         place: "KSZK, Schönherz dormitory · BME",
         description:
-          "As DevTeam leader I planned the architecture of our projects and coordinated the developers working on them, and I volunteer as a system administrator. My own work there includes the AdminSCH mailing list and notification services, the BeléptetőSCH frontend and KasszaSCH.",
+          "As DevTeam leader I planned the architecture of our projects and coordinated the developers working on them. I'm also a volunteer system administrator. Among other things, I wrote the AdminSCH mailing list and notification services, the BeléptetőSCH frontend and KasszaSCH.",
         tags: ["Team leadership", "Python FastAPI", "React TS", "System administration"],
       },
     ],
@@ -84,7 +84,7 @@ export default {
         title: "BSc in Computer Engineering",
         place: "Budapest University of Technology and Economics (BME)",
         description:
-          "Graduating in January 2027. Most of the projects below started during my university years, through KSZK.",
+          "Graduating in January 2027. Most of the projects below came out of KSZK, alongside my studies.",
       },
     ],
   },
@@ -97,17 +97,17 @@ export default {
       kassza: {
         name: "KasszaSCH",
         description:
-          "A balance and transaction system for student groups, which I designed and built. Members buy from their group's stock using an internal balance, group leaders manage items and prices, balances settle automatically, and role-based access control decides who can do what. It replaces BecskasszaSCH 2.",
+          "I designed and built this balance and transaction system for student groups. Members pay for items from their group's stock with an internal balance, and group leaders set the items and prices. Balances settle automatically, and role-based access control decides who can do what. It replaces BecskasszaSCH 2.",
       },
       levlista: {
         name: "Mailing List Manager",
         description:
-          "A backend service in AdminSCH that manages mailing lists through the Google Admin SDK and Microsoft Exchange. It serves more than 10,000 users in production.",
+          "A backend service in AdminSCH that manages mailing lists through the Google Admin SDK and Microsoft Exchange. More than 10,000 people use it in production.",
       },
       notification: {
         name: "Notification Service",
         description:
-          "Another AdminSCH service. Other projects send email and webhook notifications to users through it, so they don't have to build their own. Each project gets its own events, message templates and API keys.",
+          "Another AdminSCH service. Other projects use it to send email and webhook notifications, so they don't have to build their own. Each project gets its own events, message templates and API keys.",
       },
       belepteto: {
         name: "BeléptetőSCH",
@@ -122,7 +122,7 @@ export default {
       sprinkle: {
         name: "Automatic Sprinkler System",
         description:
-          "An Arduino controller for garden sprinklers. It switches the water through relays on a schedule kept by a real-time clock, and you set it up on a TFT screen with an automatic mode, saved profiles and a test mode.",
+          "An Arduino controller for garden sprinklers. Relays switch the water on a schedule kept by a real-time clock, and you configure it on a TFT screen. It has an automatic mode, saved profiles and a test mode.",
       },
       kareoq: {
         name: "KareoQ",
@@ -168,7 +168,7 @@ export default {
       {
         title: "Software for my community",
         description:
-          "KSZK is the student IT group of BME's Schönherz dormitory. I led its DevTeam from 2025 to 2026 and still volunteer as a system administrator. We build and run services for the students who live there, such as AdminSCH, BeléptetőSCH for door access.",
+          "KSZK is the student IT group of BME's Schönherz dormitory. I led its DevTeam from 2025 to 2026 and still volunteer as a system administrator. We build and run services for the students who live there, such as AdminSCH and BeléptetőSCH, which handles door access.",
       },
       {
         title: "AI in the dev workflow",
