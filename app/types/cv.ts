@@ -6,6 +6,7 @@ export type NavSectionId = "about" | "experience" | "projects" | "skills" | "con
 export type SectionId = NavSectionId | "education" | "interests";
 /** Projects shown as large cards with a screenshot. */
 export type FeaturedProjectId =
+  | "maxi"
   | "kassza"
   | "levlista"
   | "notification"
@@ -66,6 +67,8 @@ export type CvContent = {
   projects: {
     heading: string;
     moreHeading: string;
+    /** Label on the highlighted project card. */
+    highlightLabel: string;
     present: string;
     items: Record<ProjectId, { name: string; description: string }>;
     links: Record<LinkKind, string>;

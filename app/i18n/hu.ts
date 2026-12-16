@@ -92,9 +92,15 @@ export default {
   projects: {
     heading: "projektek",
     moreHeading: "Kisebb projektek",
+    highlightLabel: "Fejlesztés alatt",
     present: "jelenleg",
     screenshotAlt: (name) => `Képernyőkép: ${name}`,
     items: {
+      maxi: {
+        name: "MAXi",
+        description:
+          "A MAXi egy ágensalapú AI-rendszer, amely a tervezés előtt kutatja fel a fejlesztési feladatot, majd átfogó, szakaszokra és konkrét lépésekre bontott megvalósítási tervet készít. A különböző feladatokhoz specializált AI-eszközöket használ, így kevesebb tokent fogyaszt és gyorsabban dolgozik. A megvalósítás szakaszonként legfeljebb 10 fájlt érint, ezért a fejlesztő minden lépést át tud nézni, miközben a projekt végig buildelhető és a tesztek zöldek maradnak. Minden szakaszt ellenőriz a következő megkezdése előtt, így a kódminőség a teljes folyamat során megmarad. Az Azure DevOps work itemeket és a SonarQube-találatokat MCP-n keresztül olvassa, de commitolni, pusholni vagy deployolni magától soha nem fog.",
+      },
       kassza: {
         name: "KasszaSCH",
         description:

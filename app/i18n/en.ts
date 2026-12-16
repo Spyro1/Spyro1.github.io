@@ -91,9 +91,15 @@ export default {
   projects: {
     heading: "projects",
     moreHeading: "Smaller projects",
+    highlightLabel: "Under development",
     present: "Present",
     screenshotAlt: (name) => `Screenshot of ${name}`,
     items: {
+      maxi: {
+        name: "MAXi",
+        description:
+          "MAXi is an agentic AI system that researches a work request before planning, then creates a comprehensive implementation plan organized into stages and concrete steps. It uses specialized AI tools for different tasks to reduce token usage and work faster. Implementation is limited to 10 files per stage, so developers can review each increment while keeping the project buildable and its tests green throughout. Every stage is checked before the next begins, preserving code quality from start to finish. It reads Azure DevOps work items and SonarQube issues through MCP, but never commits, pushes or deploys on its own.",
+      },
       kassza: {
         name: "KasszaSCH",
         description:

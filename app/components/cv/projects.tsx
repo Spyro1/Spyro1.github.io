@@ -1,7 +1,9 @@
+import { Badge } from "~/components/ui/badge";
 import { ButtonLink } from "~/components/ui/button";
 import { ArrowRightIcon } from "~/components/ui/icons";
 import { featuredProjects, otherProjects, type Period } from "~/data/profile";
 import { useContent } from "~/i18n";
+import { cn } from "~/lib/utils";
 import { Section } from "./section";
 
 function formatPeriod(period: Period, present: string) {
@@ -17,43 +19,74 @@ export function Projects() {
       <ul className="grid gap-6 md:grid-cols-2">
         {featuredProjects.map((project) => {
           const text = t.projects.items[project.id];
+          const highlight = project.highlight === true;
           return (
-            <li key={project.id} className="group flex flex-col border border-line bg-surface transition-colors hover:border-primary/60">
-              <img
-                src={project.image}
-                alt={t.projects.screenshotAlt(text.name)}
-                loading="lazy"
-                decoding="async"
-                width={1280}
-                height={720}
-                className="aspect-video w-full border-b border-line bg-gray-op object-cover object-[left_top]"
-              />
-              <ul className="flex flex-wrap gap-x-3 gap-y-1 border-b border-line px-4 py-2 text-xs font-medium tracking-wide text-gray uppercase">
-                {project.techs.map((tech) => (
-                  <li key={tech}>{tech}</li>
-                ))}
-              </ul>
-              <div className="flex flex-1 flex-col gap-3 p-4">
-                <div>
-                  {project.period && (
-                    <p className="text-sm font-semibold tracking-wide text-primary uppercase">
-                      {formatPeriod(project.period, t.projects.present)}
-                    </p>
+            <li
+              key={project.id}
+              className={cn(
+                "group flex flex-col border bg-surface transition-colors",
+                highlight
+                  ? "border-primary bg-linear-to-br from-primary-op to-surface to-60% shadow-[0_0_48px_-12px_rgb(255_197_47/0.35)] md:col-span-2 lg:flex-row"
+                  : "border-line hover:border-primary/60",
+              )}
+            >
+              <div
+                className={cn(
+                  "shrink-0 border-b",
+                  highlight ? "border-primary/40 lg:flex lg:w-1/2 lg:items-center lg:border-r lg:border-b-0" : "border-line",
+                )}
+                style={highlight && project.imageBackdrop ? { background: project.imageBackdrop } : undefined}
+              >
+                <img
+                  src={project.image}
+                  alt={t.projects.screenshotAlt(text.name)}
+                  loading={highlight ? "eager" : "lazy"}
+                  decoding="async"
+                  width={1280}
+                  height={720}
+                  className="aspect-video w-full bg-gray-op object-cover object-[left_top]"
+                />
+              </div>
+              <div className="flex flex-1 flex-col">
+                <ul
+                  className={cn(
+                    "flex flex-wrap gap-x-3 gap-y-1 border-b px-4 py-2 text-xs font-medium tracking-wide uppercase",
+                    highlight ? "border-primary/40 text-primary/90 lg:px-6" : "border-line text-gray",
                   )}
-                  <h3 className="mt-1 text-2xl font-bold">{text.name}</h3>
-                </div>
-                <p className="flex-1 text-gray">{text.description}</p>
-                <div className="mt-1 flex flex-wrap gap-2">
-                  {project.links.map((link) => (
-                    <ButtonLink
-                      key={link.href}
-                      href={link.href}
-                      variant={link.kind === "live" ? "primary" : "secondary"}
-                    >
-                      {t.projects.links[link.kind]}
-                      <ArrowRightIcon className="size-4" />
-                    </ButtonLink>
+                >
+                  {project.techs.map((tech) => (
+                    <li key={tech}>{tech}</li>
                   ))}
+                </ul>
+                <div className={cn("flex flex-1 flex-col gap-3 p-4", highlight && "lg:gap-4 lg:p-6")}>
+                  <div>
+                    {highlight && (
+                      <p className="mb-3">
+                        <Badge tone="primary">{t.projects.highlightLabel}</Badge>
+                      </p>
+                    )}
+                    {project.period && (
+                      <p className="text-sm font-semibold tracking-wide text-primary uppercase">
+                        {formatPeriod(project.period, t.projects.present)}
+                      </p>
+                    )}
+                    <h3 className={cn("mt-1 font-bold", highlight ? "text-3xl lg:text-4xl" : "text-2xl")}>
+                      {text.name}
+                    </h3>
+                  </div>
+                  <p className={cn("flex-1", highlight ? "text-white/85" : "text-gray")}>{text.description}</p>
+                  <div className="mt-1 flex flex-wrap gap-2">
+                    {project.links.map((link) => (
+                      <ButtonLink
+                        key={link.href}
+                        href={link.href}
+                        variant={link.kind === "live" ? "primary" : "secondary"}
+                      >
+                        {t.projects.links[link.kind]}
+                        <ArrowRightIcon className="size-4" />
+                      </ButtonLink>
+                    ))}
+                  </div>
                 </div>
               </div>
             </li>

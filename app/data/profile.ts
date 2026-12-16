@@ -28,6 +28,10 @@ export type Period = { from: number; to?: number | "present" };
 export type FeaturedProject = {
   id: FeaturedProjectId;
   period?: Period;
+  /** Shown as a full-width card at the top of the list. */
+  highlight?: boolean;
+  /** CSS background behind the image where it doesn't fill its column (highlighted card on wide screens). */
+  imageBackdrop?: string;
   image: string;
   techs: string[];
   links: ProjectLink[];
@@ -40,6 +44,15 @@ export type OtherProject = {
 };
 
 export const featuredProjects: FeaturedProject[] = [
+  {
+    id: "maxi",
+    period: { from: 2026, to: "present" },
+    highlight: true,
+    image: "/images/projects/maxi.webp",
+    imageBackdrop: "linear-gradient(to bottom, #e2edf9, #c7daf2)",
+    techs: ["Python", "MCP", "Multi-agent-Workflow", "Azure DevOps", "SonarQube"],
+    links: [{ kind: "github", href: "https://github.com/Spyro1/MAXi" }],
+  },
   {
     id: "kassza",
     period: { from: 2026, to: "present" },
